@@ -128,32 +128,23 @@ A curated list of the best open-source AI skills education platforms, free inter
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI in education market is estimated at **$6.4B–$8.3B in 2025** and projected to reach **$9.0B–$11.4B in 2026** (within a broader **$300B+ online education** market). The sector exhibits a **dual-layered structure**: the underlying cloud/AI infrastructure layer is **moderately concentrated** among hyperscalers (Microsoft, Google, AWS), while the application and course-platform layer remains **fragmented** across specialized providers—though actively consolidating through M&A (e.g., Accenture acquiring Udacity, Skillsoft acquiring Codecademy, 2U acquiring edX).
 
-* [Tixu AI](https://tixu.ai) - Interactive AI learning platform teaching practical AI skills, prompt engineering, and generative AI workflows through hands-on personalized micro-lessons.
-
-* [DeepLearning.AI](https://deeplearning.ai) - Premier AI education platform founded by Andrew Ng offering specialized courses and short hands-on labs on LLMs, AI agents, RAG, and machine learning.
-
-* [Coursera](https://coursera.org) - Global online learning platform partnering with top universities and AI labs (Stanford, DeepLearning.AI, Google, IBM) for AI specializations and degrees.
-
-* [DataCamp](https://datacamp.com) - Interactive data science and AI learning platform featuring browser-based Python, SQL, ChatGPT, and machine learning workspaces with AI coding assistance.
-
-* [Udacity](https://udacity.com) - Tech-focused online learning platform offering mentor-supported Nanodegree programs in Generative AI, Deep Learning, Computer Vision, and AI Engineering.
-
-* [Brilliant](https://brilliant.org) - Interactive visual learning platform teaching the mathematical, algorithmic, and computer science foundations behind neural networks and LLMs.
-
-* [Codecademy](https://codecademy.com) - Interactive online coding platform featuring hands-on courses in Python, prompt engineering, machine learning, and AI-assisted software development.
-
-* [edX](https://edx.org) - Massive Open Online Course (MOOC) platform offering university-backed executive programs and micro-credentials in Artificial Intelligence and Data Science.
-
-* [Pluralsight](https://pluralsight.com) - Enterprise technology workforce development platform providing curated AI/ML skill paths, cloud AI labs, and skill assessments.
-
-* [Skillshare](https://skillshare.com) - Online learning community featuring practical project-based classes on creative AI tools, generative art, AI video, and productivity workflows.
-
-* [Khan Academy (Khanmigo)](https://khanacademy.org) - Nonprofit educational platform offering free math/computing courses paired with Khanmigo, a Socratic GPT-powered AI tutor.
-
-* [Google Cloud Skills Boost](https://cloudskillsboost.google) - Hands-on cloud and generative AI learning platform providing interactive Vertex AI, Gemini, and MLOps sandbox labs.
-
-* [AWS Skill Builder](https://skillbuilder.aws) - Cloud training platform offering interactive labs, game-based learning, and certifications for Amazon Bedrock, SageMaker, and Generative AI.
-
-* [Microsoft Learn](https://microsoft.com) - Free interactive technical documentation and hands-on sandbox training platform for Azure AI, Copilot, and Semantic Kernel.
+| Platform | Description | Starting Paid Tier | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Microsoft Learn](https://microsoft.com) | Free interactive technical documentation and hands-on sandbox training platform for Azure AI, Copilot, and Semantic Kernel. | $0 (100% Free) | Forever free; sandbox limited to 4 hours/session and max 10 sandboxes per 24 hours (data deleted after session). | ~$245B+ annual revenue / ~$3T+ market cap (Microsoft) |
+| [Google Cloud Skills Boost](https://cloudskillsboost.google) | Hands-on cloud and generative AI learning platform providing interactive Vertex AI, Gemini, and MLOps sandbox labs. | $29/month (Monthly Pro Subscription) | 35 free learning credits/month via Google Developer Program; 7-day free trial on Pro. | ~$350B+ annual revenue / ~$2T+ market cap (Alphabet) |
+| [AWS Skill Builder](https://skillbuilder.aws) | Cloud training platform offering interactive labs, game-based learning, and certifications for Amazon Bedrock, SageMaker, and Generative AI. | $29/month (Individual Subscription) | Forever free access to 600+ digital courses, learning plans, and Cloud Quest: Cloud Practitioner; Builder Labs locked. | ~$100B+ AWS annual revenue / ~$2T+ market cap (Amazon) |
+| [Pluralsight](https://pluralsight.com) | Enterprise technology workforce development platform providing curated AI/ML skill paths, cloud AI labs, and skill assessments. | $29/month (Standard Individual) | 10-day free trial (credit card required upfront; auto-renews). | $3.5B LBO valuation (Vista Equity Partners, 2021) |
+| [Coursera](https://coursera.org) | Global online learning platform partnering with top universities and AI labs (Stanford, DeepLearning.AI, Google, IBM) for AI specializations and degrees. | $59/month (Coursera Plus) or $399/year | 7-day free trial on Coursera Plus Monthly; free audit on select courses (no certificates/graded assignments). | ~$757M annual revenue (2025) / ~$950M market cap |
+| [edX](https://edx.org) | Massive Open Online Course (MOOC) platform offering university-backed executive programs and micro-credentials in Artificial Intelligence and Data Science. | ~$50/course (Verified Certificate) | Forever free audit track (course videos & readings; graded assignments and certificates locked). | $800M acquisition valuation (acquired by 2U, 2021) |
+| [DataCamp](https://datacamp.com) | Interactive data science and AI learning platform featuring browser-based Python, SQL, ChatGPT, and machine learning workspaces with AI coding assistance. | ~$11–$27.50/month (Premium, billed annually) or ~$35/month | Forever free Basic plan limited to the first chapter/lesson of 800+ courses (projects & certificates locked). | ~$500M–$750M valuation / $100M+ ARR |
+| [Codecademy](https://codecademy.com) | Interactive online coding platform featuring hands-on courses in Python, prompt engineering, machine learning, and AI-assisted software development. | ~$17.50/month (Plus, billed annually) or ~$35/month | Forever free Basic plan limited to ~20 introductory courses (career paths, projects & certificates locked). | $525M acquisition valuation (acquired by Skillsoft, 2021) |
+| [Skillshare](https://skillshare.com) | Online learning community featuring practical project-based classes on creative AI tools, generative art, AI video, and productivity workflows. | ~$13.99/month (billed annually at ~$168/year) or $32/month | 7-day to 30-day free trial (payment method required upfront; auto-renews). | ~$480M valuation / ~$78M ARR |
+| [Brilliant](https://brilliant.org) | Interactive visual learning platform teaching the mathematical, algorithmic, and computer science foundations behind neural networks and LLMs. | ~$13–$14/month (billed annually) or ~$25+/month | Forever free tier limited to daily problems & intro lessons; 7-day free trial on Premium (select regions/platforms). | ~$300M+ valuation / ~$15M–$20M ARR |
+| [Khan Academy (Khanmigo)](https://khanacademy.org) | Nonprofit educational platform offering free math/computing courses paired with Khanmigo, a Socratic GPT-powered AI tutor. | $4/month or $44/year (Khanmigo Learner, up to 10 child accounts) | Core courses & Khanmigo for Teachers are 100% forever free; learner AI tutor requires paid tier. | ~$117.5M annual revenue (nonprofit) |
+| [Udacity](https://udacity.com) | Tech-focused online learning platform offering mentor-supported Nanodegree programs in Generative AI, Deep Learning, Computer Vision, and AI Engineering. | ~$249/month (Nanodegree subscription) | Forever free catalog of introductory foundational courses (Nanodegree projects, mentorship & certificates locked). | ~$80M–$100M pre-acquisition valuation (acquired by Accenture, 2024) |
+| [DeepLearning.AI](https://deeplearning.ai) | Premier AI education platform founded by Andrew Ng offering specialized courses and short hands-on labs on LLMs, AI agents, RAG, and machine learning. | ~$25–$30/month (DeepLearning.AI Pro) | Forever free access to short course videos and community forums (labs, quizzes & certificates locked). | ~$50M–$78M estimated ARR (private) |
+| [Tixu AI](https://tixu.ai) | Interactive AI learning platform teaching practical AI skills, prompt engineering, and generative AI workflows through hands-on personalized micro-lessons. | $19.99 for first 4 weeks (renews at $39.99/4 weeks) | No free trial (offers conditional Satisfaction Guarantee refund policy after first purchase). | Undisclosed (privately held startup, Gitmix Limited) |
